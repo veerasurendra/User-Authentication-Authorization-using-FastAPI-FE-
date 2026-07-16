@@ -1,48 +1,38 @@
-# Task Manager Frontend (React)
+# 🚀 Task Manager Frontend
 
-A React + Vite frontend for the Task Manager application.
+![React](https://img.shields.io/badge/React-19-blue?logo=react)
+![Vite](https://img.shields.io/badge/Vite-latest-purple?logo=vite)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-4-blue?logo=tailwindcss)
 
-## Tech Stack
-
-- React (Vite)
-- Tailwind CSS
-- React Router
-- Axios
-- Context API
+Modern React frontend for Task Manager.
 
 ## Features
-
-- Login / Signup
+- Login/Signup
 - JWT Authentication
 - Protected Routes
 - Dashboard
 - Task CRUD
-- Responsive UI
-
-## Project Structure
-
-```text
-frontend/
-├── src/
-├── public/
-├── package.json
-├── vite.config.js
-└── README.md
-```
 
 ## Installation
-
 ```bash
 npm install
 npm run dev
 ```
 
-Application: http://localhost:5173
-
 ## Environment
-
 ```env
 VITE_API_URL=http://localhost:8000
 ```
 
-The frontend communicates with the FastAPI backend using Axios.
+## Screenshots
+
+```md
+![Login](images/login.png)
+
+![Signup](images/signup.png)
+
+![Dashboard](images/dashboard.png)
+```
+
+## API
+Uses Axios to communicate with the FastAPI backend.
