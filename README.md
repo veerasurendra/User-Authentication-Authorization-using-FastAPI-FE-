@@ -1,38 +1,62 @@
 # 🚀 Task Manager Frontend
 
-![React](https://img.shields.io/badge/React-19-blue?logo=react)
-![Vite](https://img.shields.io/badge/Vite-latest-purple?logo=vite)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-4-blue?logo=tailwindcss)
+<p align="center">
+<img src="images/banner.png" width="100%">
+</p>
 
+![React](https://img.shields.io/badge/React-blue?logo=react)
+![Vite](https://img.shields.io/badge/Vite-purple?logo=vite)
+![Tailwind](https://img.shields.io/badge/TailwindCSS-38BDF8?logo=tailwindcss)
+
+## 📖 Overview
 Modern React frontend for Task Manager.
 
-## Features
+## ✨ Features
 - Login/Signup
-- JWT Authentication
-- Protected Routes
 - Dashboard
-- Task CRUD
+- JWT Auth
+- Protected Routes
+- CRUD Tasks
 
-## Installation
+## 🏗 Architecture
+```text
+React → Axios → FastAPI
+```
+
+## 📂 Structure
+```text
+frontend/
+├── src/
+├── public/
+└── README.md
+```
+
+## 🚀 Installation
 ```bash
 npm install
 npm run dev
 ```
 
-## Environment
+## 🌐 Environment
 ```env
 VITE_API_URL=http://localhost:8000
 ```
 
-## Screenshots
-
-```md
+## 📸 Screenshots
 ![Login](images/login.png)
 
 ![Signup](images/signup.png)
 
 ![Dashboard](images/dashboard.png)
+
+## 🐳 Docker
+```bash
+docker compose up --build
 ```
 
-## API
-Uses Axios to communicate with the FastAPI backend.
+## 🚀 Deployment
+- Vercel
+- Netlify
+
+## 👨‍💻 Author
+Veera Surendra
