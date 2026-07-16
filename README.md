@@ -37,17 +37,7 @@ npm install
 npm run dev
 ```
 
-## 🌐 Environment
-```env
-VITE_API_URL=http://localhost:8000
-```
 
-## 📸 Screenshots
-![Login](images/login.png)
-
-![Signup](images/signup.png)
-
-![Dashboard](images/dashboard.png)
 
 ## 🐳 Docker
 ```bash
